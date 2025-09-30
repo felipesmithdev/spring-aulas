@@ -1,0 +1,24 @@
+meta {
+  name: CADASTRAR LIVRO
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/livros
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "titulo": "Harry Potter E o Prisioneiro de Azkaban",
+    "nomeAutor": "J.K Rowling",
+    "nota": 9.00,
+    "quantidadePagina": 500
+  }
+}
+
+settings {
+  encodeUrl: true
+}
